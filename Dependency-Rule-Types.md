@@ -18,7 +18,13 @@ Reject rules prevent a dependency version from being considered by dynamic versi
 
 ## Align
 
-Align rules allows the user to have a group of dependencies if present to have the same version. Example: if `jersey-core` and `jersey-server` are present make sure they use the same version. By default this will choose the largest version provided among the list.
+Align rules allows the user to have a group of dependencies if present to have the same version. Example: if `jersey-core` and `jersey-server` are present make sure they use the same version. 
+
+#### Version selection
+
+By default, alignment chooses the _highest_ version of the dependencies matched by the rule. That behavior can be changed by using `force`, specifying a static version, in which case the _lowest_ forced version is used to ensure dependencies are still aligned.
+
+#### Includes and excludes
 
 This rule has different options depending on your use case. `includes` and `excludes` are mutually exclusive, the plugin will error out if both are present in one rule.
 
