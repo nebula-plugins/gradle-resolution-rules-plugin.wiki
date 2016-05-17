@@ -1,5 +1,3 @@
-# Example rules JSON
-
 ```json
 {
     "replace" : [
