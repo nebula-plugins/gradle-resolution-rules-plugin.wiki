@@ -1,5 +1,3 @@
-# Consuming rules
-
 Dependency rules are read from the `resolutionRules` configuration. Zip and jar archives are supported, as are flat JSON files. JSON files within archives can at any directory level, and more than one json file can be provided.
 
 ```groovy
