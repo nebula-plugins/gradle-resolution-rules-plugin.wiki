@@ -31,6 +31,6 @@ nebulaResolutionRules {
 }
 ```
 
-## Dependency Lock Compatibility
+## Dependency lock compatibility
 
 To use [nebula.dependency-lock](https://github.com/nebula-plugins/gradle-dependency-lock-plugin) with this plugin, apply `nebula.dependency-lock` later than the resolution rules plugin.
