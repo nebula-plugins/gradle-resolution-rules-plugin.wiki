@@ -1,5 +1,3 @@
-# Dependency rules types
-
 ## Replace
  
 Replace rules cause dependencies to be replaced with one at different coordinates, if both dependencies are present, avoiding class conflicts due to coordinate relocations.
