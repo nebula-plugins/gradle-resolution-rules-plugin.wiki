@@ -7,9 +7,20 @@ dependencies {
 }
 ```
 
+Rules are named using the filename of the rules file, omitting the `.json` extension.
+
+## Including rules
+
+By default, all non-optional rules are applied. To enable only the specified rules, use:
+
+```groovy
+nebulaResolutionRules {
+    include = ['local-rules']
+}
+```
 ## Excluding rules
 
-Rules may be excluded by filename, omitting the `.json` extension:
+Rules can be excluded using:
 
 ```groovy
 nebulaResolutionRules {
@@ -17,17 +28,18 @@ nebulaResolutionRules {
 }
 ```
 
+If `include`s are specified, `exclude` is ignored.
+
 ## Including optional rules
 
-Optional rules files are prefixed with `optional-`, and must be included explicitly, omitting the `.json` extension from the filename:
-
+Optional rules files are prefixed with `optional-`, and can be enabled using `optional`:
 ```groovy
 dependencies {
     resolutionRules files('optional-local-rules.json')
 }
 
 nebulaResolutionRules {
-    include = ['optional-local-rules']
+    optional = ['local-rules']
 }
 ```
 
