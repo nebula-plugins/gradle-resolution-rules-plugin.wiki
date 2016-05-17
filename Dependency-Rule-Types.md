@@ -16,6 +16,10 @@ Versions are optional, and access to an entire dependency can be denied. This is
 
 Reject rules prevent a dependency version from being considered by dynamic version or `latest.*` version calculation. It does not prevent that dependency from being used if it's explicitly requested by the project.
 
+## Exclude
+
+Exclude rules excludes a dependency completely, similar to deny, but does not support a version and silently removes the dependency, rather than causing an error.
+
 ## Align
 
 Align rules allows the user to have a group of dependencies if present to have the same version. Example: if `jersey-core` and `jersey-server` are present make sure they use the same version. 
@@ -88,6 +92,3 @@ nebulaResolutionRules { // If you need to skip a rule
 }
 ```
 
-## Exclude
-
-Exclude rules excludes a dependency completely, similar to deny, but does not support a version and silently removes the dependency, rather than causing an error.
