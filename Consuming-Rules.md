@@ -8,17 +8,6 @@ dependencies {
     resolutionRules 'com.myorg:resolution-rules:latest.release'
 }
 ```
-## OSS rules
-
-We produce a rules for dependencies found in Maven Central and other public repositories, to use those rules in your project add:
-
-```groovy
-dependencies {
-    resolutionRules 'com.netflix.nebula:gradle-resolution-rules:latest.release'
-}
-```
-
-See the [resolution-rules project](https://github.com/nebula-plugins/gradle-resolution-rules) for details of the rules, and instructions on how to enable optional rule sets.
 
 ## Excluding rules
 
