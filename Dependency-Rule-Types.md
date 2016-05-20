@@ -32,14 +32,6 @@ By default, alignment chooses the _highest_ version of the dependencies matched 
 
 This rule has different options depending on your use case. `includes` and `excludes` are mutually exclusive, the plugin will error out if both are present in one rule.
 
-##### If you need to skip a rule, you can use this extension
-
-```groovy
-nebulaResolutionRules { // If you need to skip a rule 
-    skipAlignRules = ['<names>']
-}
-```
-
 #### Lock only a few dependencies in a group
 
 ```json
