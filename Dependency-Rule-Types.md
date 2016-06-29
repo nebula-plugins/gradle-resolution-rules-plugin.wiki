@@ -26,7 +26,13 @@ Align rules allows the user to have a group of dependencies if present to have t
 
 #### Version selection
 
-By default, alignment chooses the _highest_ version of the dependencies matched by the rule. That behavior can be changed by using `force`, specifying a static version, in which case the _lowest_ forced version is used to ensure dependencies are still aligned.
+By default, alignment chooses the _highest_ version of the dependencies matched by the rule. That behavior can be changed by using `force` to specify:
+
+- Static version - the _lowest_ forced version is used to align all dependencies included in the rule
+- Dynamic versions - the _highest_ force version matched by the most selective version specification, in this order:
+    - Range version
+    - Sub-version
+    - Latest version
 
 #### Includes and excludes
 
