@@ -8,6 +8,20 @@ Dependency is force replaced with new coordinates, regardless if the new depende
 
 The `module` to be replaced may omit the version, or include a static or dynamic version selectors such as ranges. The replacement specified with `with` must use static dependency version.
 
+### Minimum version rule
+
+Support for ranges allow substitute rules to be used as a minimum version rule, for example:
+
+```javascript
+"substitute": [
+    {
+        "module": "com.sun.jersey:jersey-bundle:(,1.18)",
+        "with": "com.sun.jersey:jersey-bundle:1.18",
+        ...
+    }
+]
+```
+
 ## Deny
 
 Deny rules fail the build if the specified dependency is present, forcing consumers to make a decision about the replacement of a dependency.
