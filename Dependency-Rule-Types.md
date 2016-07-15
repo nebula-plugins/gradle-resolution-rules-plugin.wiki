@@ -6,6 +6,8 @@ Replace rules cause dependencies to be replaced with one at different coordinate
 
 Dependency is force replaced with new coordinates, regardless if the new dependency is visible in the graph.
 
+The `module` to be replaced may omit the version, or include a static or dynamic version selectors such as ranges. The replacement specified with `with` must use static dependency version.
+
 ## Deny
 
 Deny rules fail the build if the specified dependency is present, forcing consumers to make a decision about the replacement of a dependency.
