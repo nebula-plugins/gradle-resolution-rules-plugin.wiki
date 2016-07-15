@@ -4,7 +4,7 @@ Replace rules cause dependencies to be replaced with one at different coordinate
 
 ## Substitute
 
-Dependency is force replaced with new coordinates, regardless if the new dependency is visible in the graph.
+Dependency replaced with new coordinates, regardless if the new dependency is visible in the graph.
 
 The `module` to be replaced may omit the version, or include a static or dynamic version selectors such as ranges. The replacement specified with `with` must include a version, but that version may be any type of version selector.
 
