@@ -6,7 +6,7 @@ Replace rules cause dependencies to be replaced with one at different coordinate
 
 Dependency is force replaced with new coordinates, regardless if the new dependency is visible in the graph.
 
-The `module` to be replaced may omit the version, or include a static or dynamic version selectors such as ranges. The replacement specified with `with` must use static dependency version.
+The `module` to be replaced may omit the version, or include a static or dynamic version selectors such as ranges. The replacement specified with `with` must include a version, but that version may be any type of version selector.
 
 ### Minimum version rule
 
@@ -21,6 +21,8 @@ Support for ranges allow substitute rules to be used as a minimum version rule, 
     }
 ]
 ```
+
+This rule results in all `jersey-bundle` versions less than `1.18` being upgraded to `1.18`.
 
 ## Deny
 
