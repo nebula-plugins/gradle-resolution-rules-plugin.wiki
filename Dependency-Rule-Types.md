@@ -1,3 +1,5 @@
+Detailed examples of the syntax of rules are available in the [Example Rules JSON](../Example-Rules-JSON) page and the [resolution rules repository](https://github.com/nebula-plugins/gradle-resolution-rules/tree/master/src/main/resources).
+
 ## Replace
  
 Replace rules cause dependencies to be replaced with one at different coordinates, if both dependencies are present, avoiding class conflicts due to coordinate relocations.
