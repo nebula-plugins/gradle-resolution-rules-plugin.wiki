@@ -1,4 +1,4 @@
-Detailed examples of the syntax of rules are available in the [Example Rules JSON](../Example-Rules-JSON) page and the [resolution rules repository](https://github.com/nebula-plugins/gradle-resolution-rules/tree/master/src/main/resources).
+Detailed examples of the syntax of rules are available in the [Example Rules JSON](Example-Rules-JSON) page and the [resolution rules repository](https://github.com/nebula-plugins/gradle-resolution-rules/tree/master/src/main/resources).
 
 ## Replace
  
